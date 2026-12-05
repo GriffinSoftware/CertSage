@@ -15,7 +15,7 @@ Usage of this software constitutes acceptance of full liability for any conseque
 namespace CertSage;
 use Exception;
 
-$version = "3.3.1";
+$version = "3.3.2";
 $dataDirectory = "../CertSage";
 
 function createDirectory($directory)
@@ -302,7 +302,7 @@ function acquireCertificate($environment)
   else
   {
     $options = [
-      "private_key_bits" => 2048,
+      "private_key_bits" => 3072,
       "private_key_type" => OPENSSL_KEYTYPE_RSA
     ];
 
@@ -470,7 +470,7 @@ function acquireCertificate($environment)
     case "RSA":
 
       $options = [
-        "private_key_bits" => 2048,
+        "private_key_bits" => 3072,
         "private_key_type" => OPENSSL_KEYTYPE_RSA
       ];
       break;
